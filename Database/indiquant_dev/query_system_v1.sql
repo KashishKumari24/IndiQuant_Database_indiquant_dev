@@ -70,3 +70,7 @@ SELECT
     username,
     RANK() OVER (ORDER BY id DESC) AS leaderboard_rank
 FROM users;
+
+SELECT * FROM users
+ORDER BY id DESC;
+
